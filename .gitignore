@@ -1,0 +1,36 @@
+# Build folders
+build/
+build-linux/
+build-windows/
+
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+*.so
+*.out
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+ninja.build
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Log files (generated at runtime)
+server.log
+
+# VS Code settings (optional — you can keep this if you want)
+.vscode/
+
+# Windows thumbnail cache
+Thumbs.db
+Desktop.ini
+
+# Mac DS_Store
+.DS_Store
